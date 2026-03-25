@@ -1,0 +1,59 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="proj1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e2e8f0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="proj1-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="600" fill="url(#proj1-bg)"/>
+  
+  <!-- Header/Navbar -->
+  <rect width="1200" height="60" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="30" y="40" font-size="20" font-weight="bold" fill="#6366f1" font-family="Arial">ShopHub</text>
+  
+  <!-- Hero section -->
+  <rect x="0" y="60" width="1200" height="300" fill="url(#proj1-accent)" opacity="0.1"/>
+  <text x="600" y="180" font-size="48" font-weight="bold" fill="#0f172a" text-anchor="middle" font-family="Arial">E-Commerce Store</text>
+  <text x="600" y="230" font-size="20" fill="#64748b" text-anchor="middle" font-family="Arial">Modern shopping experience with premium UI</text>
+  
+  <!-- Product grid -->
+  <g>
+    <!-- Product 1 -->
+    <rect x="50" y="380" width="200" height="180" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+    <rect x="50" y="380" width="200" height="100" fill="#6366f1" opacity="0.1"/>
+    <circle cx="150" cy="430" r="30" fill="#6366f1" opacity="0.3"/>
+    <text x="150" y="485" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle" font-family="Arial">Product 1</text>
+    <text x="150" y="510" font-size="12" fill="#64748b" text-anchor="middle" font-family="Arial">$99.99</text>
+    
+    <!-- Product 2 -->
+    <rect x="310" y="380" width="200" height="180" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+    <rect x="310" y="380" width="200" height="100" fill="#ec4899" opacity="0.1"/>
+    <circle cx="410" cy="430" r="30" fill="#ec4899" opacity="0.3"/>
+    <text x="410" y="485" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle" font-family="Arial">Product 2</text>
+    <text x="410" y="510" font-size="12" fill="#64748b" text-anchor="middle" font-family="Arial">$129.99</text>
+    
+    <!-- Product 3 -->
+    <rect x="570" y="380" width="200" height="180" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+    <rect x="570" y="380" width="200" height="100" fill="#06b6d4" opacity="0.1"/>
+    <circle cx="670" cy="430" r="30" fill="#06b6d4" opacity="0.3"/>
+    <text x="670" y="485" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle" font-family="Arial">Product 3</text>
+    <text x="670" y="510" font-size="12" fill="#64748b" text-anchor="middle" font-family="Arial">$89.99</text>
+    
+    <!-- Product 4 -->
+    <rect x="830" y="380" width="200" height="180" rx="8" fill="white" stroke="#e2e8f0" stroke-width="1"/>
+    <rect x="830" y="380" width="200" height="100" fill="#6366f1" opacity="0.1"/>
+    <circle cx="930" cy="430" r="30" fill="#6366f1" opacity="0.3"/>
+    <text x="930" y="485" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle" font-family="Arial">Product 4</text>
+    <text x="930" y="510" font-size="12" fill="#64748b" text-anchor="middle" font-family="Arial">$149.99</text>
+  </g>
+  
+  <!-- CTA Button -->
+  <rect x="500" y="290" width="200" height="50" rx="8" fill="url(#proj1-accent)"/>
+  <text x="600" y="325" font-size="16" font-weight="bold" fill="white" text-anchor="middle" font-family="Arial">Shop Now</text>
+</svg>

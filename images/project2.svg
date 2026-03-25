@@ -1,0 +1,59 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="proj2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0fdf4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dbeafe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="proj2-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0ea5e9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="600" fill="url(#proj2-bg)"/>
+  
+  <!-- Sidebar -->
+  <rect width="250" height="600" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <rect width="250" height="60" fill="url(#proj2-accent)"/>
+  <text x="20" y="40" font-size="18" font-weight="bold" fill="white" font-family="Arial">TaskFlow</text>
+  
+  <!-- Sidebar menu -->
+  <g>
+    <rect x="20" y="90" width="210" height="40" rx="6" fill="#10b981" opacity="0.2"/>
+    <text x="30" y="115" font-size="14" fill="#10b981" font-family="Arial">📋 My Tasks</text>
+    <text x="30" y="150" font-size="14" fill="#64748b" font-family="Arial">✓ Completed</text>
+    <text x="30" y="185" font-size="14" fill="#64748b" font-family="Arial">⏰ Upcoming</text>
+    <text x="30" y="220" font-size="14" fill="#64748b" font-family="Arial">📌 Important</text>
+  </g>
+  
+  <!-- Main content -->
+  <rect x="250" y="0" width="950" height="60" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="270" y="40" font-size="20" font-weight="bold" fill="#0f172a" font-family="Arial">Today's Tasks</text>
+  
+  <!-- Task list -->
+  <g>
+    <!-- Task 1 -->
+    <rect x="270" y="90" width="900" height="70" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+    <circle cx="310" cy="125" r="8" fill="#10b981"/>
+    <text x="340" y="125" font-size="15" font-weight="bold" fill="#0f172a" font-family="Arial">Complete project documentation</text>
+    <text x="340" y="150" font-size="12" fill="#64748b" font-family="Arial">Due today at 5:00 PM</text>
+    
+    <!-- Task 2 -->
+    <rect x="270" y="180" width="900" height="70" rx="8" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+    <circle cx="310" cy="215" r="8" fill="#0ea5e9"/>
+    <text x="340" y="215" font-size="15" font-weight="bold" fill="#0f172a" font-family="Arial">Review team feedback</text>
+    <text x="340" y="240" font-size="12" fill="#64748b" font-family="Arial">Due tomorrow</text>
+    
+    <!-- Task 3 (Completed) -->
+    <rect x="270" y="270" width="900" height="70" rx="8" fill="#f0fdf4" stroke="#d1fae5" stroke-width="1"/>
+    <line x1="310" y1="305" x2="320" y2="315" stroke="#10b981" stroke-width="2"/>
+    <line x1="320" y1="315" x2="335" y2="300" stroke="#10b981" stroke-width="2"/>
+    <text x="340" y="315" font-size="15" fill="#64748b" text-decoration="line-through" font-family="Arial">Design new dashboard layout</text>
+    <text x="340" y="330" font-size="12" fill="#10b981" font-family="Arial">✓ Completed</text>
+  </g>
+  
+  <!-- Add button -->
+  <rect x="270" y="500" width="50" height="50" rx="8" fill="url(#proj2-accent)"/>
+  <text x="295" y="530" font-size="28" fill="white" text-anchor="middle" font-family="Arial">+</text>
+</svg>
